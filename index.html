@@ -117,7 +117,7 @@ function App() {
   const [modal,setModal]=useState(null);
   const [draft,setDraft]=useState(null);
   const [modelMode,setModelMode]=useState(false);
-  const [showSpicy,setShowSpicy]=useState(()=>{try{const saved=localStorage.getItem(STORAGE_KEY+"-show-spicy");return saved===null?true:saved==="true"}catch{return true}});
+  const [showSpicy,setShowSpicy]=useState(()=>{try{const saved=localStorage.getItem(STORAGE_KEY+"-show-spicy");return saved===null?false:saved==="true"}catch{return true}});
   useEffect(()=>{setReady(true)},[]);
   useEffect(()=>{if(ready) localStorage.setItem(STORAGE_KEY,JSON.stringify(categories))},[categories,ready]);
   useEffect(()=>{if(ready) localStorage.setItem(STORAGE_KEY+"-favorites",JSON.stringify(favorites))},[favorites,ready]);
