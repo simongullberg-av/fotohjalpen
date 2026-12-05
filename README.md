@@ -2,7 +2,7 @@
 
 **Fotohjälpen** är en mobiloptimerad fältguide framtagen för hobbyfotografer som vill bli bättre på att instruera och guida sina modeller under en fotografering. Appen är byggd för att vara snabb, tydlig och enkel att använda direkt ute på plats – med en pose per sida och konkreta instruktioner att säga högt.
 
-👉 **Öppna appen direkt i mobilen:** [https://github.io](https://github.io)
+👉 **Öppna appen direkt i mobilen:** [https://github.io](simongullberg-av.github.io/fotohjalpen/)
 
 ---
 
@@ -10,7 +10,7 @@
 
 Fotohjälpen är byggd som en webbapp (PWA) och fungerar bäst när du lägger till den på hemskärmen så att den öppnas i helskärm utan webbläsarens adressfält:
 
-1. Öppna **[https://github.io](https://github.io)** i **Safari** på din iPhone *(viktigt: använd Safari, inte Chrome, för att få fullt helskärmsläge)*.
+1. Öppna **[https://github.io](simongullberg-av.github.io/fotohjalpen/)** i **Safari** på din iPhone *(viktigt: använd Safari, inte Chrome, för att få fullt helskärmsläge)*.
 2. Tryck på **Dela-ikonen** längst ner i mitten (fyrkanten med en pil uppåt).
 3. Scrolla ner och välj **Lägg till på hemskärmen**.
 4. Tryck på **Lägg till** uppe till höger.
