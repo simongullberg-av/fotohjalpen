@@ -1,0 +1,11 @@
+{
+  "name": "Fotohjälpen",
+  "short_name": "Fotohjälpen",
+  "lang": "sv-SE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F7F5",
+  "theme_color": "#F7F7F5",
+  "icons": [{ "src": "./fotohjalpen-icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any maskable" }]
+}
