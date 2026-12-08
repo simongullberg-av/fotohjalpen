@@ -1,42 +1,13 @@
-# 📸 Fotohjälpen – Poseringsbibliotek för fotografer
+# Fotohjälpen v2.8
 
-**Fotohjälpen** är en mobiloptimerad fältguide framtagen för hobbyfotografer som vill bli bättre på att instruera och guida sina modeller under en fotografering. Appen är byggd för att vara snabb, tydlig och enkel att använda direkt ute på plats – med en pose per sida och konkreta instruktioner att säga högt.
+Detta är källprojektet. Byggresultatet i `dist/` är den statiska webbplatsen som publiceras på GitHub Pages.
 
-👉 **Öppna appen direkt i mobilen:** [https://github.io](https://simongullberg-av.github.io/fotohjalpen/)
+I v2.8 har Barn 1–50 och Familjer 1–25 granskats mot instruktionerna. Felmatchade bilder i Barn och Familjer har uppdaterats; Grupper 1–10 behåller sina bilder eftersom de redan matchar texterna.
 
----
+## Publicera
 
-## 📱 Installera som en app på din iPhone (Rekommenderas)
+1. Kör `npm ci` och sedan `npm run build`.
+2. Publicera innehållet i `dist/` till webbplatsens rot i GitHub Pages.
+3. Öppna webbplatsen en gång med internetanslutning. Därefter kan appens kod och inbyggda posebilder användas offline.
 
-Fotohjälpen är byggd som en webbapp (PWA) och fungerar bäst när du lägger till den på hemskärmen så att den öppnas i helskärm utan webbläsarens adressfält:
-
-1. Öppna **[https://github.io](https://simongullberg-av.github.io/fotohjalpen/)** i **Safari** på din iPhone *(viktigt: använd Safari, inte Chrome, för att få fullt helskärmsläge)*.
-2. Tryck på **Dela-ikonen** längst ner i mitten (fyrkanten med en pil uppåt).
-3. Scrolla ner och välj **Lägg till på hemskärmen**.
-4. Tryck på **Lägg till** uppe till höger.
-
----
-
-## ✨ Funktioner
-
-* **Strukturerat poseringsbibliotek (185 poser):** Indelat i tydliga huvudkategorier och underkategorier med en ren, distraktionsfri vy per pose.
-* **Konkreta regianvisningar:** Tydliga förklaringar på vad du kan säga till modellen för att uppnå rätt uttryck och kroppshållning.
-* **"Visa för modellen"-läge:** Öppna referensbilden och posens namn i helskärm så att du enkelt kan vända telefonen mot modellen.
-* **Redigerbar & personlig:** Ändra instruktioner, lägg till egna fältanteckningar, ladda upp egna referensbilder och skapa helt egna poser och kategorier.
-* **Tekniska kamerataggar:** Redigerbara taggar för rekommenderad brännvidd, kameravinkel och ljussättning.
-* **Favoritlista:** Spara dina go-to-poser för blixtsnabb åtkomst under en session.
-* **Anpassningsbar visning:** Välj själv i inställningarna om du vill visa eller dölja *Spicy*-markeringar.
-* **Säkerhetskopiering (Export/Import):** Eftersom dina egna ändringar och uppladdade bilder sparas lokalt i din telefons webbläsare (`localStorage`), kan du när som helst exportera och återställa en `.json`-backup.
-
----
-
-## 💬 Feedback & Felrapportering
-
-Hittat en bugg, ett stavfel eller har du ett förslag på en ny funktion? Använd knappen **"Rapportera fel / Feedback"** direkt inuti appen, eller skicka ett mejl till:  
-📧 `limpanproductions+fotohjalpen@gmail.com`
-
----
-
-## 🛠️ Teknisk information
-
-Appen är byggd som en fristående single-page-applikation (React + Tailwind CSS) helt utan externa databaser eller krav på inloggning. All användardata lagras privat i enhetens lokala webbläsarminne.
+`localStorage`-nyckeln `poseringsbibliotek-v1` är bevarad. Vid första start flyttas gamla inbäddade referensbilder till IndexedDB; originalet skrivs inte om förrän bildkopiorna är sparade. Säkerhetskopior exporterar bilder i det tidigare, portabla formatet.
