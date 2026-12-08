@@ -1,7 +1,7 @@
-Fotohjälpen v2.4 – GitHub Pages
+Fotohjälpen v2.5 – GitHub Pages
 
-Packa upp zip-filen och lägg innehållet (index.html, assets/, pose-art/, manifest.webmanifest, sw.js och appikonen) i webbplatsens publicerade rotmapp i GitHub-repot.
+Lägg filerna i den publicerade rotmappen i GitHub-repot. Appens nya posebilder finns i pose-art/ och laddas lokalt av appen.
 
 Öppna webbplatsen en gång med internetanslutning så att service workern kan spara appen och posebilderna för offlinebruk. GitHub Pages levereras via HTTPS, vilket krävs för service worker.
 
-Appdata använder fortfarande localStorage-nyckeln poseringsbibliotek-v1. Befintliga bilder migreras till IndexedDB efter att kopiorna har sparats. Säkerhetskopior kan fortfarande importeras i det tidigare formatet och innehåller bilderna.
+Appdata använder fortfarande localStorage-nyckeln poseringsbibliotek-v1. Dina sparade poser och anteckningar bevaras.
