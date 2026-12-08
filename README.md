@@ -1,8 +1,8 @@
-# Fotohjälpen v2.8
+# Fotohjälpen v2.9
 
 Detta är källprojektet. Byggresultatet i `dist/` är den statiska webbplatsen som publiceras på GitHub Pages.
 
-I v2.8 har Barn 1–50 och Familjer 1–25 granskats mot instruktionerna. Felmatchade bilder i Barn och Familjer har uppdaterats; Grupper 1–10 behåller sina bilder eftersom de redan matchar texterna.
+I v2.8 granskades Barn 1–50, Familjer 1–25 och Grupper 1–10 mot instruktionerna. I v2.9 har huvudbeskärningarna i de angivna mans- och kvinnobilderna rättats, och familjebilderna återställts så att de visas korrekt.
 
 ## Publicera
 
